@@ -5,7 +5,6 @@ import Loader from '../components/Loader';
 
 const News = ({className}) => {
   const {news, setNews, fetchNews, loading} = useNewsContext();
-  console.log(news)
   useEffect(()=>{
     (async()=>{
     const data = await fetchNews();

@@ -10,7 +10,10 @@ const NewsContextProvider = ({children}) => {
     const fetchNews = async (url = '/everything/?q=india') =>{
         setLoading(true);
 try{
-  const response =  await api.get(`${url}&apiKey=${import.meta.env.VITE_NEWS_API_KEY}`)
+ const response = await api.get(
+  `${url}&apiKey=${import.meta.env.VITE_NEWS_API_KEY}`
+);
+
   setLoading(false)
   return response.data
   
